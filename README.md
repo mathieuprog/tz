@@ -312,7 +312,7 @@ around time zones are provided by [TzExtra](https://github.com/mathieuprog/tz_ex
 
 Recommended for embedded devices.
 
-* [zoneinfo](https://github.com/smartrent/zoneinfo)
+* [zoneinfo](https://github.com/nerves-time/zoneinfo)
 
 ## Acknowledgments
 
